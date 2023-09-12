@@ -4,7 +4,7 @@ Hello, I'm Asia (rhymes with Deja), a passionate and versatile professional in t
 
 ## My Journey
 
-My journey into the digital realm began with a curiosity to explore the limitless possibilities that technology offers. From my early coding adventures to managing complex IT projects, I've been on a quest to create exceptional digital experiences.
+My journey into the digital realm began with a curiosity to explore the limitless possibilities that technology offers. From my early audio adventures to managing complex IT projects, I've been on a quest to create exceptional digital experiences.
 
 ## What I Do
 
