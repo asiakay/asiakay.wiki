@@ -7,7 +7,7 @@ A React app to search and display the PLU code for grocery produce items with au
 ![Image](https://github.com/asiakay/Produce-PLU-Code-Search/raw/main/IMG_5514DE666BB8-1.jpeg)
 
 
-### [GameGuru]()
+### [GameGuru](https://github.com/asiakay/ai-game-guru)
 GameGuru is a web application that generates concepts for video games based on a keyword entered by the user. The generated concepts include a game title, genre, concept, story, protagonists, antagonists, target audience, gameplay elements, levels, gameworld and theme, visual aesthetics, competitive analysis, unique selling proposition, and monetization. GameGuru is powered by OpenAI's GPT-3 language model.
 ![Image](https://user-images.githubusercontent.com/66960776/239697440-08132fbe-a08f-4243-90bd-783589fb8888.jpg)
 
