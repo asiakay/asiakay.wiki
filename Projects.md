@@ -2,6 +2,9 @@
 Full stack developer, IT/tech project manager, and visual UX/UI specialist. Passionate about creating user-centered designs and improving client's digital experiences. Interested in job and partnership opportunities.
 ![Image](https://user-images.githubusercontent.com/66960776/241713093-2e701e8a-6af7-4070-87b3-139e08527a2e.jpg)
 
+## [Produce PLU Code Search](https://produce-plu-code-search.vercel.app/) ##
+A React app to search and display the PLU code for grocery produce items with autosuggest and accessibility features.
+
 
 ### [Repair Tracker Pro](https://repair-tracker-pro.vercel.app/)
 Repair Tracker Pro is a Next.js, Firebase, and React CRUD app for retail store managers to easily track and manage repairs with built-in notifications and data visualizations.
