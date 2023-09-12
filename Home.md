@@ -1,5 +1,4 @@
 Welcome to the asiakay wiki!
-
 ![Image](https://user-images.githubusercontent.com/66960776/241713093-2e701e8a-6af7-4070-87b3-139e08527a2e.jpg)
 ### [Professional Portfolio](https://www.asialakay.net/)
 Full stack developer, IT/tech project manager, and visual UX/UI specialist. Passionate about creating user-centered designs and improving client's digital experiences. Interested in job and partnership opportunities.
@@ -34,7 +33,11 @@ User Experience Design Inspiration: Responsive Web Design. Users can 1) make con
 ### [Web3 Dapp: Wave Portal](https://wave-portal-app-six.vercel.app/)
 Tech Stack: CLI, Git, IDEs (Visual Studio Code, Visual Studio), CI/CD, HTML5 & CSS3, MySQL, Figma for Graphic & UI/UX Design, Application Programming Interface (API), Javascript Frontend Libraries and Frameworks (jQuery, React, Gatsby, Chakra UI, Chart.js, p5.js, Webpack, tsParticles), Asynchronous JavaScript, Node.js and Express, GraphQL, Markup & Programming languages (HTML/CSS, JavaScript, Python, C#, Go), CSS Frameworks (Bootstrap, TailwindCSS, Sass), SEO, RWD, WebSockets, Blockchain Technology (Hardhat, Solidity).
 
+![Image](https://user-images.githubusercontent.com/66960776/236667844-10563ac1-41c4-44b1-bbb7-5260f80b54af.jpg)
+### [HistoryFacts](https://history-fact-app.vercel.app)
+HistoryFacts is a ReactJS web application that challenges false narratives by highlighting positive contributions made by historically marginalized groups, promoting social justice and diversity.
+Topics: JavaScript, Education, Web Development, ReactJS, History, Social Justice, Front-end Development, Full-stack Development, Diversity and Inclusion
+
 ![Image](https://user-images.githubusercontent.com/66960776/241733519-85188adf-6474-4295-8265-08550a65fea7.jpg)
 ### [UpCy-DAO: a decentralized autonomous organization (DAO)](https://upcy-dao.vercel.app/)
 Its members aim to encourage the upcycling of sustainable and previously used materials for creating new products and works of art. Members of the community can earn $UpCy tokens by participating in the community, such as by providing advice and resources on how to upcycle non-biodegradables. [View the comprehensive project initiation technical documentation](https://asialakay-docs-asiakayy.vercel.app/building-a-dao-with-JavaScript-1). Part 1, tailored for beginners, offers a detailed history and in-depth explanation of the decentralized autonomous organization (DAO) concept, providing a solid foundation for understanding UpCyDAO's mission and purpose.
-
