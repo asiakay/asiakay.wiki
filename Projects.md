@@ -4,6 +4,7 @@ Full stack developer, IT/tech project manager, and visual UX/UI specialist. Pass
 
 ## [Produce PLU Code Search](https://produce-plu-code-search.vercel.app/) ##
 A React app to search and display the PLU code for grocery produce items with autosuggest and accessibility features.
+![Image](https://github.com/asiakay/Produce-PLU-Code-Search/raw/main/IMG_5514DE666BB8-1.jpeg)
 
 
 ### [Repair Tracker Pro](https://repair-tracker-pro.vercel.app/)
