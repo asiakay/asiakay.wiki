@@ -49,5 +49,4 @@ Role: Developer
 - Contributed to democratizing game design by making the creative process more accessible and enjoyable for a broader audience.
 
 
-[Feel free to add more notable projects if you have them]
 
