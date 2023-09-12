@@ -1,16 +1,18 @@
+# Projects
+
+Welcome to my project portfolio! Here's a selection of projects I've worked on:
+
 ### [Professional Portfolio](https://www.asialakay.net/)
 Full stack developer, IT/tech project manager, and visual UX/UI specialist. Passionate about creating user-centered designs and improving client's digital experiences. Interested in job and partnership opportunities.
 ![Image](https://user-images.githubusercontent.com/66960776/241713093-2e701e8a-6af7-4070-87b3-139e08527a2e.jpg)
 
-### [Produce PLU Code Search](https://produce-plu-code-search.vercel.app/) ###
+### [Produce PLU Code Search](https://produce-plu-code-search.vercel.app/)
 A React app to search and display the PLU code for grocery produce items with autosuggest and accessibility features.
 ![Image](https://github.com/asiakay/Produce-PLU-Code-Search/raw/main/IMG_5514DE666BB8-1.jpeg)
-
 
 ### [GameGuru](https://github.com/asiakay/ai-game-guru)
 GameGuru is a web application that generates concepts for video games based on a keyword entered by the user. The generated concepts include a game title, genre, concept, story, protagonists, antagonists, target audience, gameplay elements, levels, gameworld and theme, visual aesthetics, competitive analysis, unique selling proposition, and monetization. GameGuru is powered by OpenAI's GPT-3 language model.
 ![Image](https://user-images.githubusercontent.com/66960776/239697440-08132fbe-a08f-4243-90bd-783589fb8888.jpg)
-
 
 ### [Repair Tracker Pro](https://repair-tracker-pro.vercel.app/)
 Repair Tracker Pro is a Next.js, Firebase, and React CRUD app for retail store managers to easily track and manage repairs with built-in notifications and data visualizations.
@@ -26,21 +28,17 @@ FloralFlow is a progressive web app that helps retail floral department managers
 [floralflow.vercel.app/](https://floralflow.vercel.app/)
 ![Image](https://user-images.githubusercontent.com/66960776/241733519-85188adf-6474-4295-8265-08550a65fea7.jpg)
 
-
 ### [Floral Clerk Manual](https://floral487.gitbook.io/floral-clerk-manual/)
 This guide provides a comprehensive approach to floral department processes in a retail store, covering topics such as product quality, customer service, inventory management, sustainability.
 ![Image](https://user-images.githubusercontent.com/66960776/241738038-0e1425bd-1225-4e96-8bbe-12896eade832.jpg)
-
 
 ### [Music Player](https://asiakay.github.io/music/)
 User Experience Design Inspiration: Glassmorphism. Users can 1) click a button to play/pause individual tracks, and 2) click on the forward or backward icon to play the next or previous track in the playlist/array of MP3s. Tech Stack: HTML/CSS/JavaScript, Responsive Web Design, Ableton Live, FL Studio Mobile.
 ![Image](https://user-images.githubusercontent.com/66960776/241741267-4ef525db-97fd-414d-b9ac-6de69c71318c.jpg)
 
-
 ### [Photo Gallery](https://asiakay.github.io/artphotography/)
 User Experience Design Inspiration: Responsive Web Design. Users can 1) make contact through a form, 2) view links for internal and external navigation on page scroll, and 3) view a responsive image gallery of Carbon neutral Art Photography NFTs available for sale and trade on Algogems.io.
 ![Image](https://user-images.githubusercontent.com/66960776/241743313-e04792c3-0142-4476-8c80-a6bc8f1390e5.jpg)
-
 
 ### [Web3 Dapp: Wave Portal](https://wave-portal-app-six.vercel.app/)
 Tech Stack: CLI, Git, IDEs (Visual Studio Code, Visual Studio), CI/CD, HTML5 & CSS3, MySQL, Figma for Graphic & UI/UX Design, Application Programming Interface (API), Javascript Frontend Libraries and Frameworks (jQuery, React, Gatsby, Chakra UI, Chart.js, p5.js, Webpack, tsParticles), Asynchronous JavaScript, Node.js and Express, GraphQL, Markup & Programming languages (HTML/CSS, JavaScript, Python, C#, Go), CSS Frameworks (Bootstrap, TailwindCSS, Sass), SEO, RWD, WebSockets, Blockchain Technology (Hardhat, Solidity).
