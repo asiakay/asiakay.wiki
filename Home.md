@@ -38,6 +38,6 @@ Tech Stack: CLI, Git, IDEs (Visual Studio Code, Visual Studio), CI/CD, HTML5 & C
 HistoryFacts is a ReactJS web application that challenges false narratives by highlighting positive contributions made by historically marginalized groups, promoting social justice and diversity.
 Topics: JavaScript, Education, Web Development, ReactJS, History, Social Justice, Front-end Development, Full-stack Development, Diversity and Inclusion
 
-![Image](https://user-images.githubusercontent.com/66960776/241733519-85188adf-6474-4295-8265-08550a65fea7.jpg)
+![Image](https://user-images.githubusercontent.com/66960776/241746252-664c6ff6-8cd0-4f3c-8841-b15a167aaa72.jpg)
 ### [UpCy-DAO: a decentralized autonomous organization (DAO)](https://upcy-dao.vercel.app/)
 Its members aim to encourage the upcycling of sustainable and previously used materials for creating new products and works of art. Members of the community can earn $UpCy tokens by participating in the community, such as by providing advice and resources on how to upcycle non-biodegradables. [View the comprehensive project initiation technical documentation](https://asialakay-docs-asiakayy.vercel.app/building-a-dao-with-JavaScript-1). Part 1, tailored for beginners, offers a detailed history and in-depth explanation of the decentralized autonomous organization (DAO) concept, providing a solid foundation for understanding UpCyDAO's mission and purpose.
