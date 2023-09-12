@@ -34,10 +34,20 @@ Role: Developer
 - Implemented accessibility enhancements to ensure inclusivity and a positive user experience.
 - The app provides valuable information to users, helping them make informed decisions while grocery shopping.
 
-### [Project Title]
-**[Company Name]** | [Month Year] - [Month Year]
+### GameGuru
 
-- [Provide a brief description of the project and your role in it. Mention any specific achievements or impact.]
+Description: GameGuru is a web application that generates concepts for video games based on user input, powered by OpenAI's GPT-3 language model.
+
+Role: Developer
+
+**Achievements:**
+- Developed and launched GameGuru, a user-friendly web application with a clean and intuitive interface for generating game concepts.
+- Utilized OpenAI's GPT-3 language model to provide users with detailed game titles, genres, concepts, stories, protagonists, antagonists, and more.
+- Enhanced the accessibility of the application to ensure inclusivity and a positive user experience.
+- Provided valuable game ideas and insights to both game developers and enthusiasts, fostering creativity and innovation in the gaming industry.
+- Received positive feedback from users who found inspiration and practical value in the generated game concepts.
+- Contributed to democratizing game design by making the creative process more accessible and enjoyable for a broader audience.
+
 
 [Feel free to add more notable projects if you have them]
 
