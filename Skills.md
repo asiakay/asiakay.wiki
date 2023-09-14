@@ -46,4 +46,4 @@ As a versatile professional in the tech industry, I've acquired a wide range of 
 
 - **Blockchain Technology**: Knowledge of blockchain development using technologies like Hardhat and Solidity.
 
-I continually update and expand my skill set to stay current with the evolving tech landscape. If you're interested in collaborating or have opportunities that align with my skills, feel free to [get in touch](mailto:youremail@example.com). I'm excited to contribute my expertise to innovative projects.
+I continually update and expand my skill set to stay current with the evolving tech landscape. If you're interested in collaborating or have opportunities that align with my skills, feel free to [get in touch](mailto:asialakay@gmail.com). I'm excited to contribute my expertise to innovative projects.
