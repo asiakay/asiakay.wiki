@@ -1,7 +1,7 @@
 # Experience
 
 ## Full Stack Developer and IT/Tech Project Manager
-** Asialakay Dotnet ** | Remote
+**Asialakay Dotnet** | Remote
 **Dates of Employment:** March 2021 - Present
 
 - Lead cross-functional teams in the development of web applications, focusing on user-centered designs and improving digital experiences.
@@ -12,7 +12,7 @@
 
 
 ## Visual UX/UI Specialist
-** Freelance ** | Boston/Denver
+**Freelance** | Boston/Denver
 **Dates of Employment:** [2012] - [Present]
 
 - Designed and implemented visually stunning and user-friendly interfaces for web applications.
@@ -28,15 +28,17 @@
 Description: A React app for searching and displaying PLU codes for grocery produce items.
 
 Role: Project manager/ Developer / UX/UI
+
 **Achievements:**
 - Developed a user-friendly React app with a clean and intuitive interface for quick and easy searching and display of PLU codes for grocery produce items.
 - Implemented accessibility enhancements to ensure inclusivity and a positive user experience.
-- The app provides valuable information to users, helping them make informed decisions while grocery shopping.
+- The app provides valuable information to cashiers, helping them save time while ringing up unfamiliar produce item codes.
 
 
 
 
-### [GameGuru](https://github.com/asiakay/ai-game-guru)
+### [GameGuru](https://github.com/asiakay/ai-game-guru) 
+
 Description: GameGuru is a web application that generates concepts for video games based on user input, powered by OpenAI's GPT-3 language model.
 
 Role: Project manager/ Developer
