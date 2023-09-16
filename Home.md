@@ -10,36 +10,37 @@ PROJECT PORTFOLIO
 
 1. **Produce PLU Code Search**
    - Developed a React app with autosuggest and accessibility features to search and display PLU codes for grocery produce items.
-   - Image: [[Link to Project Image](https://github.com/asiakay/Produce-PLU-Code-Search/raw/main/IMG_5514DE666BB8-1.jpeg?raw=true)](https://github.com/asiakay/Produce-PLU-Code-Search)
+   - More details: [Link to Project](https://github.com/asiakay/Produce-PLU-Code-Search)
 
 2. **GameGuru**
    - Created a web application powered by OpenAI's GPT-3 that generates video game concepts based on user-entered keywords.
    - Generated concepts include game title, genre, concept, story, and more.
-   - Image: [Link to Project Image]
+   - More details: [Link to Project](https://github.com/asiakay/ai-game-guru)
 
 3. **Repair Tracker Pro**
    - Designed a Next.js, Firebase, and React CRUD app for retail store managers to efficiently track and manage repairs.
    - Features built-in notifications and data visualizations.
-   - Image: [Link to Project Image]
+   - More details: [Link to Project](https://github.com/asiakay/repair-tracker-pro)
 
 4. **Technical/Project Documentation Blog**
    - Utilized Docusaurus with custom configurations to create a blog tailored to unique project needs.
-   - Image: [Link to Project Image]
+   - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
 
 5. **FloralFlow**
    - Developed a progressive web app to assist retail floral department managers and employees in managing inventory and streamlining workflows through data visualization.
    - Visit: [FloralFlow](https://floralflow.vercel.app/)
-   - Image: [Link to Project Image]
+   - More details: [Link to Project](https://github.com/asiakay/floralflow)
 
 6. **Floral Clerk Manual**
    - Comprehensive guide covering floral department processes in a retail store, including product quality, customer service, inventory management, and sustainability.
-   - Image: [Link to Project Image]
+   - Visit: [Floral Clerk Manual](https://floralflow.vercel.app/)
 
 7. **Music Player**
    - Created a user-friendly music player with a Glassmorphism-inspired design.
    - Features include play/pause controls and track navigation.
    - Tech Stack: HTML/CSS/JavaScript, Responsive Web Design, Ableton Live, FL Studio Mobile.
-   - Image: [Link to Project Image]
+   - Visit: [asiakay.github.io/music/](https://asiakay.github.io/music/)
+   - More details: [Link to Project](https://github.com/asiakay/music)
 
 8. **Photo Gallery**
    - Designed a responsive web gallery for Carbon-neutral Art Photography NFTs.
