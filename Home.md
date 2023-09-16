@@ -50,16 +50,19 @@ PROJECT PORTFOLIO
 
 9. **Web3 Dapp: Wave Portal**
    - Extensive tech stack including CLI, Git, IDEs, CI/CD, HTML5/CSS3, MySQL, Figma, JavaScript libraries/frameworks, Node.js, GraphQL, and more.
-   - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
+   - Visit: [wave-portal-app-six.vercel.app/](https://wave-portal-app-six.vercel.app/)
+   - More details: [Link to Project](https://github.com/asiakay/wave-portal-app)
 
 10. **HistoryFacts**
     - ReactJS web app promoting social justice and diversity by challenging false narratives and highlighting positive contributions from marginalized groups.
-    - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
+    - More details: [Link to Project](https://github.com/asiakay/history-fact-app)
+    - Visit: [https://history-fact-app.vercel.app/](https://history-fact-app.vercel.app/)
 
 11. **UpCy-DAO: Decentralized Autonomous Organization (DAO)**
     - A community-driven initiative encouraging sustainable upcycling of materials.
     - Comprehensive technical documentation available for project initiation.
-    - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
+    - Visit [upcy-dao.vercel.app/](https://upcy-dao.vercel.app/)
+    - More details: [Link to Project](https://github.com/asiakay/upcy-dao)
 
 EDUCATION
 
