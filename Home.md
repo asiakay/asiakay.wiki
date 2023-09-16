@@ -45,32 +45,33 @@ PROJECT PORTFOLIO
 8. **Photo Gallery**
    - Designed a responsive web gallery for Carbon-neutral Art Photography NFTs.
    - Features a contact form and navigation links.
-   - Image: [Link to Project Image]
+   - Visit: [asiakay.github.io/artphotography/](https://asiakay.github.io/artphotography/)
+   - More details: [Link to Project](https://github.com/asiakay/artphotography)
 
 9. **Web3 Dapp: Wave Portal**
    - Extensive tech stack including CLI, Git, IDEs, CI/CD, HTML5/CSS3, MySQL, Figma, JavaScript libraries/frameworks, Node.js, GraphQL, and more.
-   - Image: [Link to Project Image]
+   - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
 
 10. **HistoryFacts**
     - ReactJS web app promoting social justice and diversity by challenging false narratives and highlighting positive contributions from marginalized groups.
-    - Image: [Link to Project Image]
+    - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
 
 11. **UpCy-DAO: Decentralized Autonomous Organization (DAO)**
     - A community-driven initiative encouraging sustainable upcycling of materials.
     - Comprehensive technical documentation available for project initiation.
-    - Image: [Link to Project Image]
+    - More details: [Link to Project](https://github.com/asiakay/asialakay-docs)
 
 EDUCATION
 
-- Certified Software Engineer, TrueCoders, Completed August 2020
-  - Coursework in Git, OOP, C#, ASP.net, JSON, APIs
+  - Certified Software Engineer, TrueCoders, Completed August 2020
+    - Coursework in Git, OOP, C#, ASP.net, JSON, APIs
 
-- Continued Education, Community College of Denver, Completed January 2012
-  - Coursework in Journalism, Economics, Ear-training for Music Composition
+  - Continued Education, Community College of Denver, Completed January 2012
+    - Coursework in Journalism, Economics, Ear-training for Music Composition
 
-- B.S. in Audio & Media Production, New England Institute of Art, Completed August 2004
-  - Coursework in Web Development, Digital Audio Production, Video Editing, Humanities
+  - B.S. in Audio & Media Production, New England Institute of Art, Completed August 2004
+    - Coursework in Web Development, Digital Audio Production, Video Editing, Humanities
 
-- A.A. in General Concentration, Bunker Hill Community College, Completed 2003
-  - Coursework in World Literature, World History, Marketing, Sociology, Music Theory
-  - Extracurricular Activities: Student Government, Student Radio, Student Newspaper
+  - A.A. in General Concentration, Bunker Hill Community College, Completed 2003
+    - Coursework in World Literature, World History, Marketing, Sociology, Music Theory
+    - Extracurricular Activities: Student Government, Student Radio, Student Newspaper
