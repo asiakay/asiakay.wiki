@@ -10,7 +10,7 @@ PROJECT PORTFOLIO
 
 1. **Produce PLU Code Search**
    - Developed a React app with autosuggest and accessibility features to search and display PLU codes for grocery produce items.
-   - Image: [Link to Project Image](https://github.com/asiakay/Produce-PLU-Code-Search)
+   - Image: [[Link to Project Image](https://github.com/asiakay/Produce-PLU-Code-Search/raw/main/IMG_5514DE666BB8-1.jpeg?raw=true)](https://github.com/asiakay/Produce-PLU-Code-Search)
 
 2. **GameGuru**
    - Created a web application powered by OpenAI's GPT-3 that generates video game concepts based on user-entered keywords.
