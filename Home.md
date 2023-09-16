@@ -1,1 +1,75 @@
 Welcome to the asiakay wiki!
+
+ASIA GRADY
+LinkedIn: https://www.linkedin.com/in/asia-lakay-grady-669762b3
+
+SUMMARY
+Experienced AI Prompt Engineer, full-stack developer, IT/tech project manager, and visual UX/UI specialist with a passion for creating useful, user-centered designs and life-enhancing digital experiences. Actively seeking job and partnership opportunities.
+
+PROJECT PORTFOLIO
+
+1. **Produce PLU Code Search**
+   - Developed a React app with autosuggest and accessibility features to search and display PLU codes for grocery produce items.
+   - Image: [Link to Project Image]
+
+2. **GameGuru**
+   - Created a web application powered by OpenAI's GPT-3 that generates video game concepts based on user-entered keywords.
+   - Generated concepts include game title, genre, concept, story, and more.
+   - Image: [Link to Project Image]
+
+3. **Repair Tracker Pro**
+   - Designed a Next.js, Firebase, and React CRUD app for retail store managers to efficiently track and manage repairs.
+   - Features built-in notifications and data visualizations.
+   - Image: [Link to Project Image]
+
+4. **Technical/Project Documentation Blog**
+   - Utilized Docusaurus with custom configurations to create a blog tailored to unique project needs.
+   - Image: [Link to Project Image]
+
+5. **FloralFlow**
+   - Developed a progressive web app to assist retail floral department managers and employees in managing inventory and streamlining workflows through data visualization.
+   - Visit: [FloralFlow](https://floralflow.vercel.app/)
+   - Image: [Link to Project Image]
+
+6. **Floral Clerk Manual**
+   - Comprehensive guide covering floral department processes in a retail store, including product quality, customer service, inventory management, and sustainability.
+   - Image: [Link to Project Image]
+
+7. **Music Player**
+   - Created a user-friendly music player with a Glassmorphism-inspired design.
+   - Features include play/pause controls and track navigation.
+   - Tech Stack: HTML/CSS/JavaScript, Responsive Web Design, Ableton Live, FL Studio Mobile.
+   - Image: [Link to Project Image]
+
+8. **Photo Gallery**
+   - Designed a responsive web gallery for Carbon-neutral Art Photography NFTs.
+   - Features a contact form and navigation links.
+   - Image: [Link to Project Image]
+
+9. **Web3 Dapp: Wave Portal**
+   - Extensive tech stack including CLI, Git, IDEs, CI/CD, HTML5/CSS3, MySQL, Figma, JavaScript libraries/frameworks, Node.js, GraphQL, and more.
+   - Image: [Link to Project Image]
+
+10. **HistoryFacts**
+    - ReactJS web app promoting social justice and diversity by challenging false narratives and highlighting positive contributions from marginalized groups.
+    - Image: [Link to Project Image]
+
+11. **UpCy-DAO: Decentralized Autonomous Organization (DAO)**
+    - A community-driven initiative encouraging sustainable upcycling of materials.
+    - Comprehensive technical documentation available for project initiation.
+    - Image: [Link to Project Image]
+
+EDUCATION
+
+- Certified Software Engineer, TrueCoders, Completed August 2020
+  - Coursework in Git, OOP, C#, ASP.net, JSON, APIs
+
+- Continued Education, Community College of Denver, Completed January 2012
+  - Coursework in Journalism, Economics, Ear-training for Music Composition
+
+- B.S. in Audio & Media Production, New England Institute of Art, Completed August 2004
+  - Coursework in Web Development, Digital Audio Production, Video Editing, Humanities
+
+- A.A. in General Concentration, Bunker Hill Community College, Completed 2003
+  - Coursework in World Literature, World History, Marketing, Sociology, Music Theory
+  - Extracurricular Activities: Student Government, Student Radio, Student Newspaper
