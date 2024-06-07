@@ -64,17 +64,3 @@ PROJECT PORTFOLIO
     - Visit [upcy-dao.vercel.app/](https://upcy-dao.vercel.app/)
     - More details: [Link to Project](https://github.com/asiakay/upcy-dao)
 
-EDUCATION
-
-  - Certified Software Engineer, TrueCoders, Completed August 2020
-    - Coursework in Git, OOP, C#, ASP.net, JSON, APIs
-
-  - Continued Education, Community College of Denver, Completed January 2012
-    - Coursework in Journalism, Economics, Ear-training for Music Composition
-
-  - B.S. in Audio & Media Production, New England Institute of Art, Completed August 2004
-    - Coursework in Web Development, Digital Audio Production, Video Editing, Humanities
-
-  - A.A. in General Concentration, Bunker Hill Community College, Completed 2003
-    - Coursework in World Literature, World History, Marketing, Sociology, Music Theory
-    - Extracurricular Activities: Student Government, Student Radio, Student Newspaper
